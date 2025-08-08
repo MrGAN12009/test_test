@@ -1,6 +1,12 @@
+# def funk1(n):
+#     return n * n
+
+# for i in range(10):
+#     print(funk1(i))
+
 try:
-    x = int(input("ВВедите ваш возраст:"))
-except BaseException as ex:
-    print(ex)
+    age = int(input("Введите ваш возраст: "))
+except ValueError:
+    print("Неверно")
 else:
-    print(x)
+    print(f"Через 100 лет вам будет -", age + 100)
